@@ -25,9 +25,5 @@ Contributors:
   Information and Technology
 - Laura Bahamón Jiménez (https://orcid.org/0009-0003-9330-9292),
   Full-Stack Developer at Max Planck Information and Technology
-- Nora Bahaman (https://orcid.org/0009-0003-9330-9254), Max Planck
-  Information and Technology
-- Paul Trilsbeek (https://orcid.org/0000-0001-9502-1960), Head The
-  Language Archive at Max Planck Institute for Psycholinguistics
 
 Software license: MIT
