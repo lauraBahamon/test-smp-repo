@@ -1,9 +1,7 @@
 # Weather Analyser
 
-This software belongs to the research fields:
-
-- Natural Sciences / Atmospheric Science and Oceanography
-- Natural Sciences / Water Research
+This software belongs to the research field: Natural Sciences /
+Atmospheric Science and Oceanography
 
 Its intended use and its contribution to research:
 
@@ -21,9 +19,20 @@ Contributors:
   Management at Max Planck Information and Technology & Data management
   R/Y Eugen Seibold, PANGAEA data editor at Max Planck Institut für
   Chemie - Otto Hahn Institut
+- Entity 1 (http://entity-1.com), Software Development at Max Planck
+  Information and Technology
+- Laura Bahamón Jiménez (https://orcid.org/0009-0003-9330-9292), Max
+  Planck Information and Technology
+- Entity 1, Max Planck Information and Technology
 - Michael Franke (https://orcid.org/0000-0002-2661-8242), Max Planck
   Information and Technology
-- Laura Bahamón Jiménez (https://orcid.org/0009-0003-9330-9292),
-  Full-Stack Developer at Max Planck Information and Technology
 
-Software license: MIT
+Software licenses:
+
+- AGPL-3.0-only
+- Apache-2.0
+- BSD-3-Clause
+- CDDL-1.0
+- GPL-3.0-only
+- LGPL-3.0-only
+- MIT
